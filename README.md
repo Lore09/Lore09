@@ -31,9 +31,9 @@
 | | Repository | Language | Commits |
 |:---:|:---|:---:|:---:|
 | 🥇 | `BlessedRebuS/`**[Krawl](https://github.com/BlessedRebuS/Krawl)** | `Python` | 917 |
-| 🥈 | `kentrasecurity/`**[dashboard](https://github.com/kentrasecurity/dashboard)** | `HTML` | 141 |
-| 🥉 | **[pve-rancher-driver](https://github.com/Lore09/pve-rancher-driver)** | `Go` | 138 |
-| 4 | `kentrasecurity/`**[kentra](https://github.com/kentrasecurity/kentra)** | `Go` | 91 |
+| 🥈 | **[pve-rancher-driver](https://github.com/Lore09/pve-rancher-driver)** | `Go` | 138 |
+| 🥉 | `kentrasecurity/`**[dashboard](https://github.com/kentrasecurity/dashboard)** | `HTML` | 129 |
+| 4 | `kentrasecurity/`**[kentra](https://github.com/kentrasecurity/kentra)** | `Go` | 89 |
 | 5 | **[pve-rancher-ui-extension](https://github.com/Lore09/pve-rancher-ui-extension)** | `Vue` | 78 |
 <!-- TOP_CONTRIB_END -->
 
