@@ -32,9 +32,9 @@
 |:---:|:---|:---:|:---:|
 | 🥇 | `BlessedRebuS/`**[Krawl](https://github.com/BlessedRebuS/Krawl)** | `Python` | 943 |
 | 🥈 | **[pve-rancher-driver](https://github.com/Lore09/pve-rancher-driver)** | `Go` | 138 |
-| 🥉 | `kentrasecurity/`**[dashboard](https://github.com/kentrasecurity/dashboard)** | `HTML` | 121 |
-| 4 | `kentrasecurity/`**[kentra](https://github.com/kentrasecurity/kentra)** | `Go` | 85 |
-| 5 | **[pve-rancher-ui-extension](https://github.com/Lore09/pve-rancher-ui-extension)** | `Vue` | 78 |
+| 🥉 | `kentrasecurity/`**[dashboard](https://github.com/kentrasecurity/dashboard)** | `HTML` | 104 |
+| 4 | **[pve-rancher-ui-extension](https://github.com/Lore09/pve-rancher-ui-extension)** | `Vue` | 78 |
+| 5 | `kentrasecurity/`**[kentra](https://github.com/kentrasecurity/kentra)** | `Go` | 76 |
 <!-- TOP_CONTRIB_END -->
 
 ---
